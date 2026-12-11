@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "changelog"
+version = "1.0.0"
+description = "Generate CHANGELOG.md from git history, grouped by conventional-commit type and git tag."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+requires-python = ">=3.9"
+
+[project.scripts]
+changelog = "changelog.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["changelog*"]
